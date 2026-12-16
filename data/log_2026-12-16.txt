@@ -13,3 +13,18 @@
 [2026-12-16 04:56:51] 圖表已更新：charts/*.png
 [2026-12-16 04:56:51] 已寫入：data/top_risers_2026-12-16.csv
 [2026-12-16 04:56:51] Log 檔：data/log_2026-12-16.txt
+[2026-12-16 20:56:59] 洋裝 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E6%B4%8B%E8%A3%9D&page=1)
+[2026-12-16 20:57:00] 連身裙 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E9%80%A3%E8%BA%AB%E8%A3%99&page=1)
+[2026-12-16 20:57:01] 牛仔褲 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E7%89%9B%E4%BB%94%E8%A4%B2&page=1)
+[2026-12-16 20:57:03] 短裙 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E7%9F%AD%E8%A3%99&page=1)
+[2026-12-16 20:57:04] 雪紡 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E9%9B%AA%E7%B4%A1&page=1)
+[2026-12-16 20:57:05] 針織衫 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E9%87%9D%E7%B9%94%E8%A1%AB&page=1)
+[2026-12-16 20:57:06] 襯衫 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E8%A5%AF%E8%A1%AB&page=1)
+[2026-12-16 20:57:07] 西裝外套 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E8%A5%BF%E8%A3%9D%E5%A4%96%E5%A5%97&page=1)
+[2026-12-16 20:57:09] 風衣 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E9%A2%A8%E8%A1%A3&page=1)
+[2026-12-16 20:57:10] 高腰褲 → 0 (error: 404 Client Error: Not Found for url: https://ecshweb.pchome.com.tw/search/v3.3/all/results?q=%E9%AB%98%E8%85%B0%E8%A4%B2&page=1)
+[2026-12-16 20:57:11] 已寫入：data/pchome_keywords_2026-12-16.csv
+[2026-12-16 20:57:11] 已寫入：data/daily.csv
+[2026-12-16 20:57:13] 圖表已更新：charts/*.png
+[2026-12-16 20:57:13] 已寫入：data/top_risers_2026-12-16.csv
+[2026-12-16 20:57:13] Log 檔：data/log_2026-12-16.txt
